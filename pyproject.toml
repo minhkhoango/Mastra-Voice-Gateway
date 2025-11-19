@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "voice-ai"
+version = "0.1.0"
+description = ""
+authors = ["Khoa Ngo <ngominhkhoa2006@gmail.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.12"
+vocode = "^0.1.113"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
